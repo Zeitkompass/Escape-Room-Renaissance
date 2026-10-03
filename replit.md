@@ -1,15 +1,14 @@
-# [Project name]
+# Das verschollene Manuskript
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+Ein offline nutzbarer Geschichts-Escape-Room für die 8. Klasse zur Wiederholung der Renaissance und zur gemeinsamen Beantwortung der Leitfrage, warum Menschen um 1500 eine neue Zeit wahrnahmen.
 
 ## Run & Operate
 
-- `pnpm --filter @workspace/api-server run dev` — run the API server (port 5000)
+- `pnpm --filter @workspace/renaissance-escape-room run dev` — run the learning app
+- `pnpm --filter @workspace/renaissance-escape-room run typecheck` — check the learning app
 - `pnpm run typecheck` — full typecheck across all packages
 - `pnpm run build` — typecheck + build all packages
-- `pnpm --filter @workspace/api-spec run codegen` — regenerate API hooks and Zod schemas from the OpenAPI spec
-- `pnpm --filter @workspace/db run push` — push DB schema changes (dev only)
-- Required env: `DATABASE_URL` — Postgres connection string
+- Learning app: no database, account, external API, or secret is required.
 
 ## Stack
 
@@ -22,7 +21,7 @@ _Replace the heading above with the project's name, and this line with one sente
 
 ## Where things live
 
-_Populate as you build — short repo map plus pointers to the source-of-truth file for DB schema, API contracts, theme files, etc._
+The Renaissance escape-room artifact is in `artifacts/renaissance-escape-room`; its lesson content is kept separate from UI logic.
 
 ## Architecture decisions
 
@@ -34,7 +33,8 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+- For this Grade 8 history test-preparation app, students have already learned the material; reinforce connections instead of introducing new history content.
+- The learning map may be used. Do not add scores, grades, timers, penalties, or game-over states.
 
 ## Gotchas
 
