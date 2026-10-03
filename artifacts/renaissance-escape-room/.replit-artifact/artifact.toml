@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Das verschollene Manuskript"
+description = "Ein touchfreundlicher, offline nutzbarer Lern-Escape-Room für den Geschichtsunterricht der 8. Klasse. Vier frei wählbare Kapitel wiederholen Renaissance-Themen mit Hinweisen, sofortigem Feedback, lokalen Spielständen und einem gemeinsamen Leitfragen-Finale."
+version = "1.0.0"
+id = "artifacts/renaissance-escape-room"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 23643
+
+[services.development]
+run = "pnpm --filter @workspace/renaissance-escape-room run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/renaissance-escape-room", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/renaissance-escape-room/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "23643"
+BASE_PATH = "/"

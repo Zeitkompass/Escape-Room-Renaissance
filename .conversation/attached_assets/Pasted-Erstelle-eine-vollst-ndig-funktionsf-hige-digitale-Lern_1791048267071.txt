@@ -1,0 +1,868 @@
+Erstelle eine vollständig funktionsfähige, digitale Lern-Escape-Room-App für eine 8. Klasse Geschichte.
+
+TITEL:
+„Das verschollene Manuskript – Eine neue Zeit beginnt“
+
+LEITFRAGE DER UNTERRICHTSREIHE:
+„Warum hatten die Menschen um 1500 das Gefühl, in einer neuen Zeit zu leben?“
+
+WICHTIGSTER DIDAKTISCHER GRUNDSATZ:
+Diese App dient zur Vorbereitung auf einen Geschichtstest.
+
+Die Schüler haben ALLE Inhalte bereits im Unterricht erarbeitet. Die App soll diese Inhalte wiederholen, festigen und miteinander verknüpfen.
+
+Die Schwierigkeit darf ausschließlich aus den historischen Inhalten entstehen – NICHT aus komplizierten Escape-Room-Rätseln.
+
+KEINE:
+- komplizierten Logikrätsel
+- versteckten Gegenstände
+- Zahlencodes, die erst mathematisch berechnet werden müssen
+- Geschicklichkeitsspiele
+- künstlich schwierigen Rätselmechanismen
+- Aufgaben, bei denen man erst verstehen muss, „was das Spiel von mir will“
+- zusätzlichen historischen Inhalte
+
+Ein Schüler, der den Unterrichtsstoff beherrscht oder seine Lernlandkarte sinnvoll benutzt, muss zuverlässig weiterkommen können.
+
+==================================================
+1. ZIELGRUPPE UND BEDIENUNG
+==================================================
+
+8. Klasse, sprachlich und fachlich eher schwache Lerngruppe.
+
+Deshalb:
+- sehr kurze und eindeutige Arbeitsaufträge
+- keine unnötig komplizierte Sprache
+- historische Fachbegriffe verwenden, die im Unterricht vorkamen
+- wenig Fließtext
+- große Touch-Flächen
+- optimiert für iPads im Querformat
+- Aufgaben müssen vollständig per Touch funktionieren
+- Drag-and-drop nur, wenn zusätzlich Antippen als Alternative möglich ist
+- unmittelbares Feedback
+- falsche Antwort darf nicht zum Neustart führen
+- beliebig viele Versuche
+- Hilfen verfügbar, ohne sofort die Lösung zu verraten
+
+Die Lernlandkarte aus dem Unterricht darf ausdrücklich als Hilfe benutzt werden.
+
+==================================================
+2. STORY UND ATMOSPHÄRE
+==================================================
+
+Die Schüler entdecken ein altes Manuskript aus der Zeit um 1500.
+
+Die letzte Seite ist verschlüsselt.
+
+Vier Bereiche des Manuskripts müssen rekonstruiert werden:
+
+1. Wissen verbreitet sich
+2. Naturwissenschaftliche Forschung
+3. Ein neues Bild vom Weltall
+4. Europäer erkunden die Welt
+
+Jeder Bereich enthält mehrere kurze Lernaufgaben.
+
+Nach erfolgreichem Abschluss eines Bereiches erhalten die Schüler zwei GEHEIMSYMBOLE.
+
+Nach allen vier Bereichen besitzen sie insgesamt acht Symbole.
+
+Mit einer gedruckten Übersetzungsschablone der Lehrkraft übersetzen sie diese Symbole in Buchstaben.
+
+Die acht Buchstaben ergeben:
+
+N E U E  Z E I T
+
+WICHTIG:
+Die Symbolbilder werden später von der Lehrkraft als PNG-Dateien bereitgestellt.
+
+Verwende zunächst nur Platzhalter:
+
+symbol_01.png
+symbol_02.png
+...
+symbol_08.png
+
+Erstelle KEINE eigenen Symbole.
+Verwende KEINE Emojis als endgültigen Ersatz.
+Die Dateien müssen später einfach austauschbar sein.
+
+==================================================
+3. STARTSEITE
+==================================================
+
+Kurze atmosphärische Einführung:
+
+„Ein altes Manuskript ist aufgetaucht. Es stammt aus einer Zeit, in der sich die Vorstellungen der Menschen über Wissen und Welt veränderten.
+
+Doch die letzte Seite ist verschlüsselt.
+
+Löst die vier Teile des Manuskripts und sammelt die geheimen Zeichen.
+
+Eure Lernlandkarte darf euch dabei helfen.“
+
+Button:
+„Manuskript öffnen“
+
+Danach Übersicht über die vier Bereiche.
+
+Die Bereiche dürfen in beliebiger Reihenfolge bearbeitet werden.
+
+Jeder Bereich wird als Siegel / Kapitel des Manuskripts dargestellt.
+
+Status:
+○ noch nicht begonnen
+◐ begonnen
+✓ abgeschlossen
+
+==================================================
+4. BEREICH 1:
+WISSEN VERBREITET SICH
+==================================================
+
+LERNINHALTE:
+- Johannes Gutenberg
+- Buchdruck mit beweglichen Metallbuchstaben
+- Buchstaben können zu Wörtern und Texten zusammengesetzt werden.
+- Nach dem Druck können die Buchstaben neu zusammengesetzt und wiederverwendet werden.
+- Bücher können dadurch schneller hergestellt werden als beim Abschreiben von Hand.
+- Bücher und andere Texte werden in größerer Zahl hergestellt.
+- Wissen, Ideen und Neuigkeiten können sich dadurch schneller verbreiten.
+- Um 1500 wurden in Europa bereits sehr viele Bücher gedruckt.
+
+AUFGABE 1 – REIHENFOLGE
+
+Überschrift:
+„Wie funktioniert Gutenbergs Buchdruck?“
+
+Vier Karten müssen in die richtige Reihenfolge gebracht werden:
+
+A: Einzelne Metallbuchstaben werden zu Wörtern und Zeilen zusammengesetzt.
+B: Die Druckform wird mit Farbe bestrichen.
+C: Papier wird auf die Druckform gepresst.
+D: Die Buchstaben können danach neu zusammengesetzt und wiederverwendet werden.
+
+Lösung:
+A → B → C → D
+
+Bedienung:
+Karten per Touch auswählen und über Pfeile hoch/runter verschieben.
+Nicht ausschließlich Drag-and-drop.
+
+Nach richtiger Lösung:
+„Richtig! Bewegliche Buchstaben konnten immer wieder neu verwendet werden.“
+
+--------------------------------------------------
+
+AUFGABE 2 – ZUORDNUNG
+
+Überschrift:
+„Vor und nach Gutenberg“
+
+Ordne zu:
+
+VOR DEM BUCHDRUCK:
+- Bücher werden von Hand abgeschrieben.
+- Die Herstellung eines Buches dauert lange.
+- Bücher sind selten.
+
+MIT DEM BUCHDRUCK:
+- Viele gleiche Texte können hergestellt werden.
+- Bücher können schneller hergestellt werden.
+- Wissen und Neuigkeiten verbreiten sich schneller.
+
+--------------------------------------------------
+
+AUFGABE 3 – ANKREUZEN
+
+Frage:
+„Warum war der Buchdruck eine so wichtige Erfindung?“
+
+Mehrere Antworten können richtig sein.
+
+□ Bücher konnten schneller hergestellt werden. RICHTIG
+□ Wissen konnte sich schneller verbreiten. RICHTIG
+□ Jeder Mensch besaß sofort eigene Bücher. FALSCH
+□ Viele gleiche Exemplare eines Textes konnten gedruckt werden. RICHTIG
+□ Gutenberg erfand das Schreiben. FALSCH
+
+Feedback bei Fehler:
+„Überlege: Was änderte sich gegenüber dem Abschreiben von Hand?“
+
+Nach Abschluss:
+Zeige symbol_01.png und symbol_02.png groß und deutlich.
+
+Text:
+„Ihr habt zwei Zeichen des Manuskripts gefunden. Übertragt sie mit eurer Übersetzungsschablone.“
+
+==================================================
+5. BEREICH 2:
+NATURWISSENSCHAFTLICHE FORSCHUNG
+==================================================
+
+Dieser Bereich basiert auf dem im Unterricht verwendeten Arbeitsblatt über medizinische Forschung und Leonardo da Vinci.
+
+LERNINHALTE:
+- Medizinisches Wissen stützte sich lange stark auf alte Bücher.
+- Einige Aussagen über den menschlichen Körper waren nicht korrekt.
+- Um 1500 begannen einige Gelehrte, überliefertes Wissen stärker selbst zu überprüfen.
+- Leonardo da Vinci untersuchte die Körper verstorbener Menschen.
+- Er untersuchte unter anderem Knochen, Muskeln, Schädel, Organe und das Herz.
+- Er zeichnete sehr genau, was er beobachtete.
+- Entscheidend ist der Wandel:
+  beobachten → untersuchen → überprüfen → neues Wissen
+- Leonardo veröffentlichte seine anatomischen Forschungen nicht.
+- Deshalb hatten seine Erkenntnisse zunächst kaum Auswirkungen auf die Medizin seiner Zeit.
+- Später konnten veröffentlichte neue Erkenntnisse durch den Buchdruck weiter verbreitet und in der Ausbildung von Medizinern genutzt werden.
+
+KEINE Wissensfrage nach Galen.
+KEINE Wissensfrage nach Vesalius.
+Diese Namen sind keine notwendigen Testinhalte.
+
+--------------------------------------------------
+
+AUFGABE 1 – ZUORDNUNG
+
+Überschrift:
+„Wie verändert sich die Forschung?“
+
+Zwei Bereiche:
+
+ÜBERLIEFERTES WISSEN
+und
+SELBST FORSCHEN
+
+Karten:
+
+„Eine Aussage steht in einem alten medizinischen Buch.“
+→ ÜBERLIEFERTES WISSEN
+
+„Leonardo untersucht selbst einen menschlichen Körper.“
+→ SELBST FORSCHEN
+
+„Eine alte Erklärung wird übernommen, ohne sie selbst zu überprüfen.“
+→ ÜBERLIEFERTES WISSEN
+
+„Leonardo vergleicht seine Beobachtungen mit bisherigen Vorstellungen.“
+→ SELBST FORSCHEN
+
+„Der Aufbau des Herzens wird genau untersucht.“
+→ SELBST FORSCHEN
+
+--------------------------------------------------
+
+AUFGABE 2 – LÜCKENTEXT
+
+Überschrift:
+„Der neue Weg zum Wissen“
+
+Wortbank:
+beobachten
+untersuchen
+überprüfen
+Bücher
+
+Text:
+
+„Gelehrte verließen sich nicht mehr nur auf alte ________.
+Sie begannen, selbst zu __________, den menschlichen Körper zu __________ und bisheriges Wissen zu __________.“
+
+Lösung:
+Bücher
+beobachten
+untersuchen
+überprüfen
+
+Wörter sollen durch Antippen eingesetzt werden können.
+
+--------------------------------------------------
+
+AUFGABE 3 – ANKREUZEN
+
+Frage:
+„Leonardo machte sehr genaue anatomische Untersuchungen. Warum veränderten seine Erkenntnisse die Medizin seiner Zeit trotzdem zunächst kaum?“
+
+A: Weil Leonardo seine anatomischen Forschungen nicht veröffentlichte. RICHTIG
+B: Weil Leonardo keine menschlichen Körper untersuchte. FALSCH
+C: Weil Bücher um 1500 grundsätzlich verboten waren. FALSCH
+D: Weil niemand mehr an Medizin interessiert war. FALSCH
+
+Feedback:
+„Leonardo sammelte viele Erkenntnisse – aber andere Menschen mussten auch davon erfahren können.“
+
+--------------------------------------------------
+
+AUFGABE 4 – VERKNÜPFUNG MIT DEM BUCHDRUCK
+
+Frage:
+„Was musste passieren, damit neues medizinisches Wissen auch andere Ärzte erreichen konnte?“
+
+A: Forschungsergebnisse mussten veröffentlicht und verbreitet werden. RICHTIG
+B: Forscher mussten ihre Ergebnisse geheim halten. FALSCH
+C: Man musste wieder ausschließlich alte Bücher benutzen. FALSCH
+
+Nach richtiger Antwort:
+
+„Genau! Neues Wissen allein verändert noch wenig. Es muss auch verbreitet werden.“
+
+Damit wird bewusst eine Verbindung zu Bereich 1 hergestellt.
+
+Nach Abschluss:
+symbol_03.png + symbol_04.png.
+
+==================================================
+6. BEREICH 3:
+EIN NEUES BILD VOM WELTALL
+==================================================
+
+LERNINHALTE:
+- Die Erde ist eine Kugel.
+- Bereits antike griechische Gelehrte wussten bzw. begründeten dies.
+- Ein Hinweis war, dass bei einem Schiff am Horizont zuerst der Mast sichtbar wird.
+- Aristoteles verwies außerdem auf den runden Schatten der Erde bei einer Mondfinsternis.
+- Das lange verbreitete geozentrische Weltbild stellte die Erde in den Mittelpunkt.
+- Ptolemäus entwickelte dieses Modell in der Antike.
+- Kopernikus beobachtete die Bewegungen der Planeten.
+- Er erklärte sie durch ein Modell, bei dem die Erde wie andere Planeten um die Sonne kreist.
+- Dieses Modell heißt heliozentrisches Weltbild.
+- Kopernikus veröffentlichte seine Studien 1543.
+- Seine Vorstellung widersprach der damaligen kirchlichen Lehre.
+- Galileo Galilei unterstützte später das neue Weltbild durch weitere Beobachtungen.
+- Die katholische Kirche erkannte die Erkenntnisse von Kopernikus und Galilei erst viel später an.
+
+--------------------------------------------------
+
+AUFGABE 1 – BILD/MODELL-ZUORDNUNG
+
+Zeige zwei einfache, deutlich unterscheidbare schematische Darstellungen.
+
+Modell A:
+Erde im Mittelpunkt.
+
+Modell B:
+Sonne im Mittelpunkt.
+
+Die Schüler ordnen zu:
+
+geozentrisches Weltbild
+heliozentrisches Weltbild
+
+Danach zusätzliche Frage:
+
+„Was steht beim geozentrischen Weltbild im Mittelpunkt?“
+→ Erde
+
+„Was steht beim heliozentrischen Weltbild im Mittelpunkt?“
+→ Sonne
+
+--------------------------------------------------
+
+AUFGABE 2 – BEGRIFFE ZUORDNEN
+
+Ordne zu:
+
+Ptolemäus
+→ geozentrisches Weltbild
+
+Kopernikus
+→ heliozentrisches Weltbild
+
+Galileo Galilei
+→ Beobachtungen unterstützen später das neue Weltbild
+
+--------------------------------------------------
+
+AUFGABE 3 – BEWEISE FÜR DIE KUGELGESTALT
+
+Überschrift:
+„Woher wusste man, dass die Erde eine Kugel ist?“
+
+Wähle die beiden passenden Beobachtungen:
+
+□ Bei einem Schiff am Horizont wird zuerst der Mast sichtbar. RICHTIG
+□ Bei einer Mondfinsternis wirft die Erde einen runden Schatten. RICHTIG
+□ Die Sonne ist gelb. FALSCH
+□ Sterne leuchten nachts. FALSCH
+
+Feedback:
+„Diese Beobachtungen waren bereits lange vor Kopernikus bekannt.“
+
+WICHTIG:
+Die App darf NICHT behaupten, Kolumbus oder die Menschen um 1500 hätten erst entdeckt, dass die Erde rund ist.
+
+--------------------------------------------------
+
+AUFGABE 4 – LÜCKENTEXT
+
+Wortbank:
+Erde
+Sonne
+Kopernikus
+heliozentrisch
+
+„Im alten geozentrischen Weltbild stand die ______ im Mittelpunkt.
+
+Nikolaus __________ beschrieb ein anderes Modell.
+
+Darin kreist die Erde um die ______.
+
+Dieses Modell nennt man __________.“
+
+Lösung:
+Erde
+Kopernikus
+Sonne
+heliozentrisch
+
+--------------------------------------------------
+
+AUFGABE 5 – ANKREUZEN
+
+Frage:
+„Warum führte das neue Weltbild zu einem Konflikt mit der Kirche?“
+
+A:
+Die Vorstellung widersprach der damaligen kirchlichen Auslegung der Bibel. RICHTIG
+
+B:
+Die Kirche glaubte nicht an Planeten. FALSCH
+
+C:
+Kopernikus wollte alle Kirchen schließen. FALSCH
+
+D:
+Astronomie war grundsätzlich verboten. FALSCH
+
+Nach Abschluss:
+symbol_05.png + symbol_06.png.
+
+==================================================
+7. BEREICH 4:
+EUROPÄER ERKUNDEN DIE WELT
+==================================================
+
+LERNINHALTE:
+- Europäische Seefahrer suchten neue Seewege nach Indien bzw. Asien.
+- Kolumbus wollte Indien erreichen, indem er nach Westen segelte.
+- Er erhielt Unterstützung vom spanischen Königspaar.
+- Ziele waren unter anderem:
+  neue Länder für Spanien,
+  Menschen zum Christentum bekehren,
+  Reichtümer gewinnen.
+- Kolumbus brach 1492 mit drei Schiffen auf.
+- Nach mehreren Wochen erreichte er Inseln der Bahamas.
+- Er glaubte weiterhin, Asien erreicht zu haben.
+- Kolumbus erkundete auf weiteren Reisen unter anderem Kuba und Haiti und erreichte später das südamerikanische Festland.
+- Er starb in dem Glauben, in Asien gewesen zu sein.
+- Später wurde Europäern klar, dass es sich um einen für sie neuen Kontinent handelte.
+- Andere Seefahrer erkundeten ebenfalls neue Routen.
+- Vasco da Gama erreichte Indien auf dem Seeweg um Afrika.
+- Magellans Expedition führte zur ersten Weltumsegelung.
+- Magellan selbst starb während der Reise.
+- Diese Fahrten erweiterten das geografische Wissen der Europäer.
+
+WICHTIG:
+Die App darf NICHT behaupten:
+„Kolumbus bewies, dass die Erde rund ist.“
+
+Die App soll außerdem sprachlich vermeiden, dass Amerika vorher „unentdeckt“ oder unbewohnt gewesen sei.
+Wenn von „Entdeckung“ gesprochen wird, ist die europäische Perspektive gemeint.
+
+--------------------------------------------------
+
+AUFGABE 1 – KOLUMBUS' PLAN
+
+Frage:
+„Was war Kolumbus' Plan?“
+
+A:
+Nach Westen segeln, um einen Seeweg nach Indien zu finden. RICHTIG
+
+B:
+Nach Westen segeln, um zu beweisen, dass die Erde rund ist. FALSCH
+
+C:
+Afrika vollständig zu umsegeln. FALSCH
+
+D:
+Direkt nach Australien zu fahren. FALSCH
+
+--------------------------------------------------
+
+AUFGABE 2 – ZIELE ZUORDNEN
+
+Überschrift:
+„Warum unterstützte Spanien Kolumbus?“
+
+Wähle die drei passenden Ziele:
+
+□ neue Länder für Spanien gewinnen RICHTIG
+□ Reichtümer erwerben RICHTIG
+□ Menschen zum Christentum bekehren RICHTIG
+□ beweisen, dass die Erde eine Scheibe ist FALSCH
+□ eine Universität in Amerika gründen FALSCH
+
+--------------------------------------------------
+
+AUFGABE 3 – REIHENFOLGE
+
+Überschrift:
+„Kolumbus' Reise“
+
+Ordne:
+
+1. Kolumbus bricht 1492 mit drei Schiffen auf.
+2. Er segelt nach Westen über den Atlantik.
+3. Er erreicht Inseln der Bahamas.
+4. Er glaubt, einen Teil Asiens erreicht zu haben.
+5. Weitere Reisen erweitern das Wissen der Europäer über diese Gebiete.
+
+--------------------------------------------------
+
+AUFGABE 4 – WER SUCHT WELCHEN WEG?
+
+Zuordnung:
+
+Kolumbus
+→ westwärts über den Atlantik
+
+Vasco da Gama
+→ um Afrika bis nach Indien
+
+Magellans Expedition
+→ erste Weltumsegelung
+
+WICHTIG:
+Formuliere „Magellans Expedition“, nicht „Magellan umrundete als erster Mensch selbst die Erde“, da Magellan während der Reise starb.
+
+--------------------------------------------------
+
+AUFGABE 5 – RICHTIG ODER FALSCH?
+
+Zeige nacheinander:
+
+„Kolumbus wusste bei seiner ersten Reise, dass er einen neuen Kontinent erreicht hatte.“
+→ FALSCH
+
+Feedback:
+„Er glaubte, einen Teil Asiens erreicht zu haben.“
+
+„Kolumbus wollte einen westlichen Seeweg nach Indien finden.“
+→ RICHTIG
+
+„Menschen lebten bereits lange vor Kolumbus in Amerika.“
+→ RICHTIG
+
+„Die europäischen Entdeckungsfahrten erweiterten das geografische Wissen der Europäer.“
+→ RICHTIG
+
+„Kolumbus bewies, dass die Erde eine Kugel ist.“
+→ FALSCH
+
+Feedback:
+„Dass die Erde kugelförmig ist, war europäischen Gelehrten bereits lange bekannt.“
+
+Nach Abschluss:
+symbol_07.png + symbol_08.png.
+
+==================================================
+8. CODE-FINALE
+==================================================
+
+Nachdem alle vier Bereiche abgeschlossen wurden:
+
+Zeige die acht gesammelten Symbole in der Reihenfolge:
+
+symbol_01.png
+symbol_02.png
+symbol_03.png
+symbol_04.png
+
+kleiner Abstand
+
+symbol_05.png
+symbol_06.png
+symbol_07.png
+symbol_08.png
+
+Darunter acht Eingabefelder:
+
+_ _ _ _   _ _ _ _
+
+Hinweis:
+
+„Benutzt eure Übersetzungsschablone.“
+
+Die richtige Eingabe lautet:
+
+NEUE ZEIT
+
+Groß-/Kleinschreibung ignorieren.
+
+Bei falscher Eingabe:
+„Der Code stimmt noch nicht. Kontrolliert die Zeichen noch einmal mit eurer Schablone.“
+
+KEINE Bestrafung.
+KEIN Neustart.
+
+Bei richtiger Eingabe:
+Animation: Die letzte Seite des Manuskripts öffnet sich.
+
+==================================================
+9. DAS EIGENTLICHE FINALE:
+DIE LEITFRAGE
+==================================================
+
+Der Code ist NICHT das eigentliche Lernziel.
+
+Nach „NEUE ZEIT“ erscheint:
+
+„Ihr habt das Manuskript geöffnet.
+
+Aber warum wirkte diese Zeit überhaupt neu?“
+
+Zeige vier Karten:
+
+BUCHDRUCK
+„Bücher und Texte konnten schneller hergestellt werden. Wissen und neue Ideen verbreiteten sich schneller.“
+
+FORSCHUNG
+„Gelehrte beobachteten und untersuchten selbst und überprüften überliefertes Wissen.“
+
+WELTBILD
+„Alte Vorstellungen über die Stellung der Erde wurden durch neue Beobachtungen infrage gestellt.“
+
+ENTDECKUNGSFAHRTEN
+„Die Reisen erweiterten das Wissen der Europäer über die Welt.“
+
+Dann:
+
+„Beantwortet gemeinsam die Leitfrage.“
+
+Leitfrage groß anzeigen:
+
+„Warum hatten die Menschen um 1500 das Gefühl, in einer neuen Zeit zu leben?“
+
+Die Schüler sollen NICHT einfach eine fertige Musterlösung anklicken.
+
+Zeige zunächst nur einen großen freien Denkbereich und:
+
+„Erklärt eure Antwort eurem Partner / eurer Partnerin.“
+
+Button:
+„Ich brauche Hilfe“
+
+ERSTE HILFE:
+„Bezieht mindestens drei Bereiche des Manuskripts in eure Antwort ein.“
+
+Button:
+„Noch eine Hilfe“
+
+ZWEITE HILFE:
+Zeige Satzstarter:
+
+„Durch den Buchdruck …“
+„Forscher begannen …“
+„Das Bild vom Weltall …“
+„Durch die Entdeckungsfahrten …“
+
+Button:
+„Lösung überprüfen“
+
+Dann erscheint eine mögliche Zusammenfassung:
+
+„Um 1500 veränderte sich in mehreren Bereichen der Umgang mit Wissen und Welt. Bücher und Ideen konnten sich schneller verbreiten. Gelehrte untersuchten Dinge stärker selbst und überprüften altes Wissen. Neue Beobachtungen veränderten Vorstellungen vom Weltall. Entdeckungsfahrten erweiterten außerdem das Wissen der Europäer über die Welt.“
+
+Darunter:
+
+„Wenn du diese Zusammenhänge erklären kannst, bist du für diesen Teil des Tests gut vorbereitet.“
+
+==================================================
+10. HILFESYSTEM
+==================================================
+
+Jede Aufgabe bekommt einen kleinen Button:
+
+„Hinweis“
+
+Hinweis 1:
+nur Denkanstoß.
+
+Beispiel Buchdruck:
+„Vergleiche den Buchdruck mit dem Abschreiben eines Buches von Hand.“
+
+Hinweis Weltbild:
+„Schau darauf, was jeweils im Mittelpunkt steht.“
+
+Hinweis Kolumbus:
+„Was wollte Kolumbus erreichen – und was wusste er damals noch nicht?“
+
+Wenn möglich:
+zweiter Hinweis nach erneutem Antippen.
+
+Der zweite Hinweis darf konkreter werden.
+
+Aber:
+Die Lösung niemals sofort anzeigen.
+
+==================================================
+11. FEEDBACK
+==================================================
+
+Feedback soll inhaltlich helfen.
+
+NICHT nur:
+„Falsch!“
+
+Sondern zum Beispiel:
+
+„Noch nicht. Kolumbus wollte Indien erreichen. Überlege, in welche Richtung er dafür segelte.“
+
+oder:
+
+„Fast. Achte darauf, was beim geozentrischen Weltbild im Mittelpunkt steht.“
+
+Richtige Antworten kurz bestätigen und wenn sinnvoll den Zusammenhang erklären.
+
+Keine Punkte.
+
+Keine Noten.
+
+Kein Zeitdruck.
+
+Keine Leben/Herzen.
+
+Kein Game Over.
+
+==================================================
+12. GESTALTUNG
+==================================================
+
+Stil:
+historisches Renaissance-Manuskript / Gelehrtenzimmer um 1500.
+
+Elegant und atmosphärisch, aber für eine 8. Klasse.
+
+KEIN:
+- Piratenstil
+- Fantasy-Magie
+- Comicstil
+- kindlicher Grundschulstil
+- buntes Quiz-App-Design
+
+Gestaltungselemente:
+- Pergament
+- dunkles Holz
+- Tinte
+- Feder
+- alte Karten
+- astronomische Zeichnungen
+- anatomische Skizzen
+- Druckbuchstaben
+- Siegel
+- Messinstrumente
+- dezente Renaissance-Ornamente
+
+Farben:
+warmes Creme
+Pergament
+dunkles Braun
+Bordeaux
+dunkles Petrol
+dezentes Messing/Gold
+
+Gute Lesbarkeit ist wichtiger als Dekoration.
+
+Keine schwer lesbaren Frakturschriften für Aufgaben.
+
+Überschriften dürfen historisch wirken.
+Aufgabentexte in sehr gut lesbarer Schrift.
+
+==================================================
+13. FORTSCHRITT
+==================================================
+
+Oben dauerhaft eine kleine Fortschrittsanzeige:
+
+[ Buchdruck ] [ Forschung ] [ Weltbild ] [ Entdeckungsfahrten ]
+
+Abgeschlossene Bereiche bekommen ein geöffnetes Siegel bzw. Häkchen.
+
+Außerdem:
+
+„Geheimzeichen: 4 / 8“
+
+Die Schüler sollen jederzeit zur Manuskriptübersicht zurückkehren können.
+
+==================================================
+14. TECHNISCHE ANFORDERUNGEN
+==================================================
+
+- React/Vite oder vorhandener Replit-Standardstack
+- iPad Safari
+- Touch-first
+- Landscape optimiert
+- responsive
+- kein Login
+- kein Backend erforderlich
+- keine externe API
+- keine KI-Funktion
+- nach dem Laden keine Internetverbindung für die Aufgaben nötig
+- Fortschritt mindestens während der aktuellen Sitzung speichern
+- gerne localStorage, damit ein versehentliches Neuladen nicht alles löscht
+- Button „Neu starten“
+- vor Neustart Sicherheitsabfrage
+- keine Audioabhängigkeit
+- keine Aufgabe darf nur über Hover funktionieren
+- große Buttons und Touch-Flächen
+
+SEHR WICHTIG FÜR DIE LEHRKRAFT:
+
+Lagere ALLE Inhalte zentral in einer gut lesbaren Datenstruktur aus, z.B.:
+
+escapeRoomData.js
+
+Dort müssen leicht editierbar sein:
+- Aufgaben
+- Antwortmöglichkeiten
+- richtige Lösungen
+- Feedback
+- Hinweise
+- Symbol-Dateinamen
+- Reihenfolge
+- Texte des Finales
+
+Keine Lerninhalte tief in Komponenten verstecken.
+
+==================================================
+15. QUALITÄTSSICHERUNG
+==================================================
+
+Bevor du die App als fertig meldest:
+
+Teste jede Aufgabe selbst.
+
+Prüfe insbesondere:
+
+1. Kann jede richtige Lösung akzeptiert werden?
+2. Funktionieren alle Touch-Interaktionen?
+3. Kann man nach einer falschen Antwort erneut antworten?
+4. Funktionieren alle Hinweise?
+5. Werden die zwei Symbole erst nach Abschluss eines Bereichs vergeben?
+6. Bleiben abgeschlossene Bereiche abgeschlossen?
+7. Werden genau acht Symbole gesammelt?
+8. Ergibt der finale Code „NEUE ZEIT“?
+9. Funktioniert das Finale?
+10. Funktioniert „Neu starten“?
+11. Gibt es keine Sackgasse?
+12. Gibt es keine Aufgabe, für deren Lösung Wissen nötig ist, das oben nicht als Lerninhalt angegeben wurde?
+13. Wird nirgendwo behauptet, Kolumbus habe bewiesen, dass die Erde rund ist?
+14. Wird Magellans Expedition korrekt von Magellan als Person unterschieden?
+15. Wird nicht behauptet, Amerika sei vor Kolumbus unbewohnt oder unbekannt gewesen?
+16. Sind alle Texte auf einem iPad ohne Zoomen gut lesbar?
+
+ERSTELLE ZUERST DIE VOLLSTÄNDIG FUNKTIONIERENDE APP MIT ALLEN AUFGABEN.
+
+ERST DANACH dekorative Details und zusätzliche Animationen ergänzen.
+
+Wenn eine dekorative Idee die Bedienbarkeit oder Stabilität verschlechtert, weglassen.
