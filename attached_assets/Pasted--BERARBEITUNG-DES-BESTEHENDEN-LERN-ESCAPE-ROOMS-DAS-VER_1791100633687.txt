@@ -1,0 +1,1054 @@
+ÜBERARBEITUNG DES BESTEHENDEN LERN-ESCAPE-ROOMS
+„DAS VERSCHOLLENE MANUSKRIPT – EINE NEUE ZEIT BEGINNT“
+
+Überarbeite die bereits vorhandene App. Erstelle KEINE komplett neue App.
+
+Behalte:
+- die bestehende Grundgestaltung und Atmosphäre
+- die vier Kapitel
+- die Navigation
+- die Fortschrittsanzeige
+- das Sammeln der Symbole
+- den finalen Symbolcode
+- funktionierende technische Komponenten
+- das Finale zur Leitfrage
+
+Überarbeite vor allem die LERNAUFGABEN.
+
+==================================================
+1. ZENTRALES ZIEL DER ÜBERARBEITUNG
+==================================================
+
+Die bisherige Version ist fachlich zu einfach.
+
+Die App dient der Vorbereitung auf einen Geschichtstest in einer 8. Klasse.
+
+Sie soll NICHT hauptsächlich prüfen, ob Schüler sehr einfache Informationen wiedererkennen können.
+
+Die Schüler sollen:
+
+- zentrale Begriffe aktiv aus dem Gedächtnis abrufen
+- Fachbegriffe korrekt schreiben
+- Ursachen und Folgen miteinander verbinden
+- Informationen ordnen
+- historische Aussagen auf Fehler überprüfen
+- Zusammenhänge zwischen den vier Themen herstellen
+- bekannte Inhalte auf kleine neue Situationen anwenden
+- zwischen ähnlichen bzw. plausiblen Aussagen unterscheiden
+- am Ende die übergeordnete Leitfrage beantworten können
+
+GLEICHZEITIG gilt weiterhin:
+
+Die Schwierigkeit soll aus dem GESCHICHTSSTOFF entstehen und NICHT aus komplizierten Escape-Room-Mechanismen.
+
+Keine komplizierten Logikrätsel.
+Keine mathematischen Codes.
+Keine versteckten Gegenstände.
+Keine Geschicklichkeitsaufgaben.
+Keine Aufgaben, bei denen die Schüler erst lange herausfinden müssen, wie der Rätselmechanismus funktioniert.
+
+Die Bedienung muss immer unmittelbar verständlich sein.
+
+==================================================
+2. GRUNDSTRUKTUR JEDES KAPITELS
+==================================================
+
+Jedes der vier Kapitel soll mehrere unterschiedliche Aufgaben enthalten.
+
+Die Aufgaben sollen NICHT alle nach demselben Schema funktionieren.
+
+Nutze abwechslungsreich:
+
+- Zuordnung
+- Ursache-Wirkungs-Ketten
+- Reihenfolge
+- Multiple Choice mit plausiblen Ablenkern
+- Mehrfachauswahl
+- Richtig/Falsch mit anschließender Korrektur
+- Fehlertexte
+- Lückentexte
+- freie Eingabe wichtiger Schlüsselbegriffe
+- Bild-/Modellzuordnung
+- kleine historische Fälle
+- Verknüpfungsaufgaben zwischen verschiedenen Themen
+
+Nicht jede Aufgabe benötigt jedes Format.
+
+WICHTIG:
+Keine Station darf überwiegend aus simplen Multiple-Choice-Fragen bestehen.
+
+Innerhalb eines Kapitels soll ungefähr diese Lernprogression entstehen:
+
+1. Wissen aktivieren
+2. Wissen anwenden
+3. Zusammenhänge herstellen
+4. anspruchsvollere „Siegelprüfung“
+
+Erst nach erfolgreicher Siegelprüfung werden die beiden Symbole des Kapitels vergeben.
+
+==================================================
+3. SCHLÜSSELWÖRTER AKTIV SCHREIBEN
+==================================================
+
+Ein wichtiges neues Element sind Aufgaben mit FREIER TEXTEINGABE.
+
+Die Schüler sollen zentrale Fachbegriffe und Namen selbst aus dem Gedächtnis schreiben.
+
+Diese Aufgaben werden sichtbar gekennzeichnet als:
+
+„SCHLÜSSELWORT“
+
+Dabei KEINE Wortbank und KEINE Antwortmöglichkeiten anzeigen.
+
+Zentrale Schlüsselwörter dieser Einheit:
+
+- Lettern
+- Gutenberg / Johannes Gutenberg
+- geozentrisch
+- heliozentrisch
+- Kopernikus
+- Kolumbus
+
+Optional, aber weniger wichtig:
+- Galileo Galilei
+
+Vasco da Gama und Magellan müssen nicht zwingend frei geschrieben werden. Diese Namen können über Karten-/Zuordnungsaufgaben wiederholt werden.
+
+Leonardo da Vinci muss nicht als Name abgefragt werden. Bei ihm ist das Verständnis seiner Forschungsmethode wichtiger.
+
+==================================================
+4. AUSWERTUNG DER SCHLÜSSELWÖRTER
+==================================================
+
+Bei freien Texteingaben:
+
+- Groß-/Kleinschreibung ignorieren
+- Leerzeichen am Anfang und Ende ignorieren
+- offensichtliche zusätzliche Leerzeichen ignorieren
+- bei Namen sinnvolle Varianten akzeptieren
+
+Beispiele:
+
+Johannes Gutenberg:
+akzeptiere „Johannes Gutenberg“ und „Gutenberg“
+
+Nikolaus Kopernikus:
+akzeptiere „Nikolaus Kopernikus“ und „Kopernikus“
+
+Christoph Kolumbus:
+akzeptiere „Christoph Kolumbus“ und „Kolumbus“
+
+Galileo Galilei:
+akzeptiere „Galileo Galilei“ und „Galilei“
+
+Bei den Fachbegriffen:
+
+Lettern
+geozentrisch
+heliozentrisch
+
+soll die korrekte Schreibweise ausdrücklich geübt werden.
+
+Bei einem Schreibfehler:
+
+1. Versuch:
+„Fast – überprüfe die Schreibweise noch einmal.“
+
+NICHT sofort die Lösung zeigen.
+
+2. Fehlversuch:
+eine kleine orthografische Hilfe geben.
+
+Beispiele:
+
+Lettern:
+„Das Wort beginnt mit L und hat 7 Buchstaben.“
+
+geozentrisch:
+„Achte auf den Anfang: geo…“
+
+heliozentrisch:
+„Achte auf den Anfang: helio…“
+
+3. Fehlversuch:
+stärkere Hilfe, z.B. Silben bzw. Wortbestandteile:
+„helio – zentrisch“
+
+Danach darf das Wort vollständig als Hilfe erscheinen.
+
+ABER:
+Der Schüler muss es anschließend trotzdem selbst korrekt in das Feld eintippen.
+
+==================================================
+5. RETRIEVAL PRACTICE
+
+Sehr wichtig:
+
+Frage einen Begriff NICHT unmittelbar frei ab, nachdem er gerade ausgeschrieben auf dem Bildschirm zu sehen war.
+
+Negativbeispiel:
+
+Aufgabe 1:
+„Kopernikus entwickelte das heliozentrische Weltbild.“
+
+Aufgabe 2:
+„Wie hieß der Gelehrte?“
+
+Das prüft nur Kurzzeitgedächtnis.
+
+Zwischen dem Sehen eines Schlüsselwortes und seinem aktiven Abruf sollen möglichst andere Aufgaben liegen.
+
+Auch innerhalb der App dürfen wichtige Begriffe später erneut auftauchen.
+
+==================================================
+6. KAPITEL 1 – WISSEN VERBREITET SICH
+==================================================
+
+Lerninhalte:
+
+- Johannes Gutenberg
+- Buchdruck um 1450
+- bewegliche Metallbuchstaben = Lettern
+- Lettern können zusammengesetzt und wiederverwendet werden
+- Bücher können schneller hergestellt werden
+- mehr gleiche Exemplare können hergestellt werden
+- Wissen, Ideen und Neuigkeiten verbreiten sich schneller
+- Unterschied zum Abschreiben von Hand
+
+Die Aufgaben sollen anspruchsvoller werden als bisher.
+
+--------------------------------------------------
+AUFGABE 1 – URSACHE-WIRKUNGS-KETTE
+--------------------------------------------------
+
+Überschrift:
+„Eine Erfindung verändert die Verbreitung von Wissen“
+
+Die Schüler erhalten folgende Karten:
+
+- einzelne Metallbuchstaben können neu zusammengesetzt werden
+- dieselben Buchstaben können wiederverwendet werden
+- Texte können schneller hergestellt werden
+- mehr gleiche Bücher und Texte entstehen
+- Wissen und Neuigkeiten können sich schneller verbreiten
+
+Zusätzlich zwei Störkarten:
+
+- Menschen müssen Bücher nicht mehr lesen
+- Bücher werden nicht mehr aus Papier hergestellt
+
+Auftrag:
+
+„Bringe die Entwicklung in eine sinnvolle Ursache-Wirkungs-Reihenfolge. Zwei Karten gehören nicht in die Kette.“
+
+Richtige Kette:
+
+bewegliche/neu zusammensetzbare Metallbuchstaben
+→ wiederverwendbar
+→ schnellere Herstellung
+→ mehr Exemplare
+→ schnellere Verbreitung von Wissen und Neuigkeiten
+
+--------------------------------------------------
+AUFGABE 2 – SCHLÜSSELWORT
+--------------------------------------------------
+
+Erst einige Zeit nach Aufgabe 1:
+
+„Wie nennt man die einzelnen beweglichen Metallbuchstaben beim Buchdruck?“
+
+Freie Eingabe.
+
+Lösung:
+Lettern
+
+--------------------------------------------------
+AUFGABE 3 – QUELLE / ARGUMENTIEREN
+--------------------------------------------------
+
+Nutze inhaltlich die im Unterricht behandelte Kritik an gedruckten Büchern:
+
+Ein Gelehrter aus der Zeit kritisiert gedruckte Bücher. Er findet handgeschriebene Bücher wertvoller und schöner.
+
+Frage:
+
+„Welche Argumente zeigen trotzdem, warum sich der Buchdruck durchsetzen konnte? Wähle die ZWEI wichtigsten.“
+
+Antwortmöglichkeiten:
+
+A:
+Texte konnten schneller vervielfältigt werden. RICHTIG
+
+B:
+Wissen konnte mehr Menschen erreichen. RICHTIG
+
+C:
+Gedruckte Bücher enthielten grundsätzlich keine Fehler. FALSCH
+
+D:
+Seit dem Buchdruck konnte jeder Mensch lesen. FALSCH
+
+E:
+Handgeschriebene Bücher verschwanden sofort vollständig. FALSCH
+
+--------------------------------------------------
+AUFGABE 4 – SCHLÜSSELWORT PERSON
+--------------------------------------------------
+
+Später:
+
+„Welcher Mann entwickelte um 1450 den Buchdruck mit beweglichen Metallbuchstaben?“
+
+Freie Eingabe.
+
+Lösung:
+Gutenberg / Johannes Gutenberg
+
+--------------------------------------------------
+SIEGELPRÜFUNG BUCHDRUCK
+--------------------------------------------------
+
+Zeige:
+
+„Ein Gelehrter entwickelt 1500 eine neue Idee. Warum hat diese Idee jetzt eine größere Chance, viele Menschen zu erreichen als 100 Jahre zuvor?“
+
+Die Schüler sollen drei Bausteine auswählen und in eine sinnvolle Reihenfolge bringen:
+
+- Seine Idee kann gedruckt werden.
+- Viele gleiche Exemplare können entstehen.
+- Die Idee kann sich schneller verbreiten.
+
+Störbausteine:
+- Jeder Mensch muss seiner Idee zustimmen.
+- Handschriften sind nun verboten.
+
+Nach richtiger Lösung:
+Siegel öffnet sich.
+Zwei Symbole vergeben.
+
+==================================================
+7. KAPITEL 2 – NATURWISSENSCHAFTLICHE FORSCHUNG
+==================================================
+
+Lerninhalte:
+
+- Wissen wurde lange stark aus alten Büchern übernommen.
+- Um 1500 begannen einige Gelehrte, überliefertes Wissen stärker selbst zu überprüfen.
+- Leonardo untersuchte menschliche Körper.
+- Er beobachtete sehr genau.
+- Er untersuchte unter anderem Knochen, Muskeln, Organe, Schädel und Herz.
+- Er fertigte genaue Zeichnungen an.
+- zentrale Entwicklung:
+  beobachten → untersuchen → überprüfen → neues Wissen
+- Leonardo veröffentlichte seine anatomischen Forschungen nicht.
+- deshalb hatten seine Erkenntnisse zunächst kaum Auswirkungen auf die Medizin
+- veröffentlichtes Wissen kann durch den Buchdruck verbreitet werden
+
+KEINE Wissensfrage nach Galen.
+KEINE Wissensfrage nach Vesalius.
+
+--------------------------------------------------
+AUFGABE 1 – HISTORISCHER FORSCHUNGSFALL
+--------------------------------------------------
+
+Situation:
+
+„In einem alten medizinischen Buch steht eine Erklärung über den menschlichen Körper. Leonardo beobachtet bei einer Untersuchung etwas anderes.“
+
+Frage:
+
+„Wie würde Leonardo nach der neuen Art zu forschen vorgehen?“
+
+Mehrfachauswahl:
+
+A:
+Die eigene Beobachtung genau untersuchen. RICHTIG
+
+B:
+Die Aussage des alten Buches überprüfen. RICHTIG
+
+C:
+Die Beobachtung ignorieren, weil das Buch älter ist. FALSCH
+
+D:
+Den menschlichen Körper genau zeichnen und vergleichen. RICHTIG
+
+E:
+Das alte Buch verbrennen. FALSCH
+
+--------------------------------------------------
+AUFGABE 2 – FORSCHUNGSWEG
+--------------------------------------------------
+
+Bringe in eine sinnvolle Reihenfolge:
+
+BEOBACHTEN
+→ UNTERSUCHEN
+→ ÜBERPRÜFEN
+→ NEUES WISSEN
+
+Die Begriffe dürfen hier sichtbar sein.
+
+--------------------------------------------------
+AUFGABE 3 – FOLGEN
+--------------------------------------------------
+
+Ordne:
+
+Leonardo untersucht menschliche Körper.
+→ Er gewinnt neue Erkenntnisse.
+
+Leonardo zeichnet seine Beobachtungen genau auf.
+→ Wissen wird festgehalten.
+
+Leonardo veröffentlicht seine anatomischen Forschungen nicht.
+→ Seine Erkenntnisse verbreiten sich zunächst kaum.
+
+--------------------------------------------------
+AUFGABE 4 – VERKNÜPFUNG MIT KAPITEL 1
+--------------------------------------------------
+
+Frage:
+
+„Leonardo gewinnt neues Wissen. Es erreicht aber kaum andere Mediziner. Welche Entwicklung aus einem anderen Kapitel könnte dabei helfen?“
+
+Nicht sofort Antwortmöglichkeiten zeigen.
+
+Zunächst ein freies kurzes Eingabefeld:
+
+„Nenne die Erfindung.“
+
+Akzeptiere:
+Buchdruck
+
+Wenn falsch:
+nach einem Fehlversuch Hinweis:
+„Denke an das Kapitel ‚Wissen verbreitet sich‘.“
+
+Danach:
+„Erkläre den Zusammenhang.“
+
+Bausteine sinnvoll verbinden:
+
+Forschung erzeugt neues Wissen.
++
+Buchdruck kann Wissen verbreiten.
+=
+Neue Erkenntnisse können mehr Menschen erreichen.
+
+--------------------------------------------------
+SIEGELPRÜFUNG FORSCHUNG
+--------------------------------------------------
+
+Zeige zwei fiktive Forscher:
+
+Forscher A:
+„In einem alten Buch steht es so. Deshalb muss es stimmen.“
+
+Forscher B:
+„In einem alten Buch steht es so. Ich untersuche selbst, ob es stimmt.“
+
+Frage:
+
+„Welcher Forscher steht stärker für die Veränderungen um 1500 – und warum?“
+
+Schüler wählen Forscher B.
+
+Danach müssen sie ZWEI Begründungen auswählen:
+
+- Er beobachtet selbst.
+- Er überprüft überliefertes Wissen.
+
+Störantworten:
+- Er glaubt grundsätzlich nichts mehr.
+- Er liest keine Bücher.
+- Er kennt bereits alle richtigen Antworten.
+
+Danach Siegel öffnen + Symbole.
+
+==================================================
+8. KAPITEL 3 – EIN NEUES BILD VOM WELTALL
+==================================================
+
+Lerninhalte:
+
+- Kugelgestalt der Erde war bereits lange bekannt.
+- Beobachtung eines Schiffes am Horizont
+- runder Erdschatten bei Mondfinsternis
+- geozentrisches Weltbild
+- Erde im Mittelpunkt
+- Ptolemäus
+- heliozentrisches Weltbild
+- Sonne im Mittelpunkt
+- Kopernikus
+- Beobachtung der Planetenbewegungen
+- Veröffentlichung 1543
+- Konflikt mit damaliger kirchlicher Lehre
+- Galileo unterstützt später das neue Weltbild durch Beobachtungen
+
+--------------------------------------------------
+AUFGABE 1 – BEOBACHTUNGEN DEUTEN
+--------------------------------------------------
+
+Zeige zwei Beobachtungen:
+
+1.
+Ein Schiff fährt hinter den Horizont. Der untere Teil verschwindet zuerst, der Mast zuletzt.
+
+2.
+Bei einer Mondfinsternis ist der Schatten der Erde rund.
+
+Frage:
+
+„Welche Schlussfolgerung unterstützen beide Beobachtungen?“
+
+Antwort:
+Die Erde ist kugelförmig.
+
+Störantworten:
+- Die Erde steht im Mittelpunkt des Weltalls.
+- Die Sonne kreist um die Erde.
+- Kolumbus hat Amerika erreicht.
+
+--------------------------------------------------
+AUFGABE 2 – MODELL ERKENNEN + SCHLÜSSELWORT
+--------------------------------------------------
+
+Zeige NUR eine Grafik mit der Erde im Mittelpunkt.
+
+Keine Beschriftung „geozentrisch“.
+
+Frage:
+
+„Wie heißt dieses Weltbild?“
+
+Freie Eingabe.
+
+Lösung:
+geozentrisch
+
+Später im Kapitel:
+
+Zeige NUR das Modell mit der Sonne im Mittelpunkt.
+
+Frage:
+
+„Wie heißt dieses Weltbild?“
+
+Freie Eingabe.
+
+Lösung:
+heliozentrisch
+
+Die beiden Begriffe NICHT unmittelbar hintereinander abfragen.
+
+--------------------------------------------------
+AUFGABE 3 – FEHLERTEXT
+--------------------------------------------------
+
+Überschrift:
+„Im Manuskript haben sich Fehler eingeschlichen.“
+
+Text:
+
+„Kopernikus übernahm das geozentrische Weltbild. In seinem Modell stand die Erde im Mittelpunkt. Seine Vorstellung bestätigte die damalige kirchliche Lehre. Galileo widerlegte später das Modell von Kopernikus.“
+
+Die Schüler müssen die vier falschen Aussagen/Textteile identifizieren.
+
+Danach jeweils die richtige Korrektur auswählen:
+
+Kopernikus
+→ heliozentrisches Weltbild
+
+Mittelpunkt
+→ Sonne
+
+Kirche
+→ das neue Weltbild widersprach der damaligen kirchlichen Lehre
+
+Galileo
+→ Beobachtungen unterstützten das neue Weltbild
+
+--------------------------------------------------
+AUFGABE 4 – SCHLÜSSELWORT PERSON
+--------------------------------------------------
+
+Nachdem zwischenzeitlich andere Aufgaben bearbeitet wurden:
+
+„Welcher Gelehrte beschrieb das Weltbild, bei dem die Erde um die Sonne kreist?“
+
+Freie Eingabe.
+
+Lösung:
+Kopernikus / Nikolaus Kopernikus
+
+--------------------------------------------------
+AUFGABE 5 – VERGLEICH
+--------------------------------------------------
+
+Erstelle zwei Spalten:
+
+GEozentrisch:
+Erde im Mittelpunkt
+
+HELIOzentrisch:
+Sonne im Mittelpunkt
+
+Die Schüler müssen passende Aussagen zuordnen.
+
+Aber:
+Die Begriffe selbst sollen zu diesem Zeitpunkt nicht mehr als Lösungshilfe eingeblendet werden, wenn sie bereits aktiv geschrieben wurden.
+
+--------------------------------------------------
+SIEGELPRÜFUNG WELTBILD
+--------------------------------------------------
+
+Aussage:
+
+„Um 1500 entdeckten die Menschen, dass die Erde eine Kugel ist. Deshalb entwickelte Kopernikus das heliozentrische Weltbild.“
+
+Frage:
+
+„Diese Aussage enthält einen wichtigen Fehler. Welchen?“
+
+Richtige Kernaussage:
+
+Die Kugelgestalt der Erde war schon lange bekannt. Neu war bei Kopernikus die Erklärung, dass die Erde wie andere Planeten um die Sonne kreist.
+
+Baue die Aufgabe so, dass die Schüler diese Korrektur aus sinnvollen Satzbausteinen zusammensetzen.
+
+Danach Siegel + Symbole.
+
+==================================================
+9. KAPITEL 4 – EUROPÄER ERKUNDEN DIE WELT
+==================================================
+
+Lerninhalte:
+
+- Suche nach Seewegen nach Indien/Asien
+- Kolumbus will westwärts nach Indien
+- spanisches Königspaar unterstützt ihn
+- Ziele: neue Länder, Reichtum, Christianisierung
+- 1492
+- drei Schiffe
+- Bahamas
+- Kolumbus glaubt, Asien erreicht zu haben
+- weitere Reisen
+- Wissen der Europäer über die Welt erweitert sich
+- Vasco da Gama: Seeweg um Afrika nach Indien
+- Magellans Expedition: erste Weltumsegelung
+- Magellan selbst stirbt während der Reise
+
+--------------------------------------------------
+AUFGABE 1 – ROUTEN ANALYSIEREN
+--------------------------------------------------
+
+Zeige eine vereinfachte Weltkarte mit drei deutlich unterschiedlichen Routen.
+
+Die Schüler ordnen zu:
+
+Kolumbus
+→ westwärts über den Atlantik
+
+Vasco da Gama
+→ um Afrika nach Indien
+
+Magellans Expedition
+→ Weltumsegelung
+
+Die Karte soll funktional sein.
+Keine unnötig detaillierte historische Karte nötig.
+
+--------------------------------------------------
+AUFGABE 2 – SCHLÜSSELWORT
+--------------------------------------------------
+
+Später und NICHT unmittelbar nachdem sein Name sichtbar war:
+
+Zeige die westliche Route von Europa über den Atlantik.
+
+Frage:
+
+„Welcher Seefahrer brach 1492 auf dieser Route auf?“
+
+Freie Eingabe.
+
+Lösung:
+Kolumbus / Christoph Kolumbus
+
+--------------------------------------------------
+AUFGABE 3 – KOLUMBUS' IRRTUMSKETTE
+--------------------------------------------------
+
+Ordne:
+
+Ziel:
+Indien erreichen
+
+→
+
+Entscheidung:
+westwärts über den Atlantik segeln
+
+→
+
+1492:
+Inseln der Bahamas erreichen
+
+→
+
+Kolumbus' Deutung:
+Er glaubt, einen Teil Asiens erreicht zu haben.
+
+→
+
+Spätere Erkenntnis der Europäer:
+Es handelt sich um einen für sie bisher unbekannten Kontinent.
+
+--------------------------------------------------
+AUFGABE 4 – ZIELE
+--------------------------------------------------
+
+Frage:
+
+„Warum unterstützte das spanische Königspaar Kolumbus?“
+
+Wähle passende Ziele:
+
+- neue Länder für Spanien gewinnen
+- Reichtümer erwerben
+- Menschen zum Christentum bekehren
+
+Plausible Störantworten:
+
+- beweisen, dass die Erde rund ist
+- wissenschaftlich untersuchen, ob Amerika existiert
+- die erste Weltumsegelung durchführen
+
+--------------------------------------------------
+AUFGABE 5 – AUSSAGE EINES SCHÜLERS
+--------------------------------------------------
+
+Zeige:
+
+„Kolumbus fuhr 1492 los, weil er beweisen wollte, dass die Erde rund ist. Als er Amerika erreichte, wusste er sofort, dass er einen neuen Kontinent entdeckt hatte.“
+
+Auftrag:
+
+„In dieser Aussage stecken mehrere Fehler. Finde und verbessere sie.“
+
+Die Schüler sollen erkennen:
+
+FEHLER 1:
+Kolumbus wollte nicht die Kugelgestalt der Erde beweisen.
+
+KORREKTUR:
+Er suchte einen westlichen Seeweg nach Indien.
+
+FEHLER 2:
+Er wusste nicht, dass er einen für Europäer neuen Kontinent erreicht hatte.
+
+KORREKTUR:
+Er glaubte, einen Teil Asiens erreicht zu haben.
+
+WICHTIG:
+Die Formulierung soll deutlich machen, dass Amerika bereits von Menschen bewohnt war.
+
+--------------------------------------------------
+AUFGABE 6 – MAGELLAN
+--------------------------------------------------
+
+Aussage:
+
+„Magellan war der erste Mensch, der die Erde umsegelte.“
+
+Richtig oder falsch?
+
+Lösung:
+FALSCH.
+
+Anschließend richtige Korrektur auswählen:
+
+„Magellans Expedition führte zur ersten Weltumsegelung. Magellan selbst starb während der Reise.“
+
+--------------------------------------------------
+SIEGELPRÜFUNG ENTDECKUNGSFAHRTEN
+--------------------------------------------------
+
+Frage:
+
+„Warum gehören die Entdeckungsfahrten zum Thema ‚Eine neue Zeit beginnt‘?“
+
+Die Schüler sollen eine Ursache-Wirkungs-Kette herstellen:
+
+Europäer suchen neue Seewege.
+→ Sie erreichen für sie bisher unbekannte Gebiete.
+→ Karten und bisherige Vorstellungen reichen nicht mehr aus.
+→ Das geografische Wissen der Europäer erweitert und verändert sich.
+
+Störkarten:
+- Erst jetzt erkennen Menschen, dass die Erde rund ist.
+- Vor Kolumbus lebten keine Menschen in Amerika.
+
+Danach Siegel + Symbole.
+
+==================================================
+10. KAPITELÜBERGREIFENDE VERKNÜPFUNGEN
+==================================================
+
+Baue mindestens ZWEI Aufgaben ein, bei denen Inhalte verschiedener Kapitel verbunden werden.
+
+Eine davon ist bereits:
+
+LEONARDO + BUCHDRUCK:
+Neues Wissen muss nicht nur gewonnen, sondern auch verbreitet werden.
+
+Baue zusätzlich eine zweite Verbindung ein.
+
+Geeignete Verbindung:
+
+FORSCHUNG + WELTBILD
+
+Frage:
+
+„Was haben Leonardos Untersuchungen und das neue Weltbild gemeinsam?“
+
+Richtige Kernaussage:
+
+„Überlieferte Vorstellungen wurden nicht einfach übernommen, sondern durch eigene Beobachtungen und Untersuchungen überprüft.“
+
+Störantworten:
+
+- Beide wollten beweisen, dass alle alten Bücher falsch waren.
+- Beide beschäftigten sich mit Entdeckungsreisen.
+- Beide lehnten Bücher grundsätzlich ab.
+
+Diese Verknüpfungsaufgabe sollte eher gegen Ende erscheinen.
+
+==================================================
+11. SCHWIERIGKEIT UND HILFEN
+==================================================
+
+Die Aufgaben dürfen anspruchsvoll sein.
+
+ABER:
+Niemand soll am Weiterlernen gehindert werden.
+
+Deshalb gestufte Hilfen.
+
+Stufe 1:
+Denkanstoß.
+
+Stufe 2:
+inhaltliche Eingrenzung.
+
+Stufe 3:
+starke Hilfestellung.
+
+Bei Schlüsselwörtern:
+orthografische Hilfen wie oben beschrieben.
+
+Bei komplexeren Aufgaben:
+Nach mehreren Fehlversuchen nicht einfach die komplette Lösung anzeigen.
+
+Stattdessen Teilaufgaben bzw. Hinweise geben.
+
+Beispiel:
+
+„Überlege zuerst: Was wollte Kolumbus ursprünglich erreichen?“
+
+Danach kann der Schüler erneut versuchen.
+
+==================================================
+12. KEINE UNNÖTIGE VEREINFACHUNG
+==================================================
+
+Die Zielgruppe ist zwar eine eher leistungsschwache 8. Klasse.
+
+Das bedeutet:
+
+- sprachlich klare Aufgaben
+- übersichtliche Bedienung
+- Hilfen
+- kurze Texte
+
+Es bedeutet NICHT:
+
+- nur einfache Faktenfragen
+- offensichtlich falsche Ablenkantworten
+- ständige Wiederholung derselben Information
+- Aufgaben, die sich ohne Nachdenken lösen lassen
+
+Falsche Antwortmöglichkeiten sollen PLAUSIBEL sein.
+
+Beispiel schlecht:
+
+„Was steht im heliozentrischen Weltbild im Mittelpunkt?“
+
+A Sonne
+B Banane
+C Ritterburg
+
+Beispiel besser:
+
+A Sonne
+B Erde
+C Mond
+D Fixsterne
+
+==================================================
+13. SYMBOLCODE BEIBEHALTEN
+==================================================
+
+Der bestehende Symbolcode bleibt grundsätzlich erhalten.
+
+Nach jeder bestandenen Siegelprüfung:
+2 Symbole.
+
+Insgesamt:
+8 Symbolpositionen.
+
+Finale:
+NEUE ZEIT
+
+Die Symbole sind nur der motivierende Escape-Room-Rahmen.
+
+Sie dürfen keine zusätzliche schwierige Logikaufgabe darstellen.
+
+WICHTIG:
+Die endgültigen Symbolgrafiken werden später von der Lehrkraft geliefert.
+
+Keine Emojis als endgültige Symbole erstellen.
+
+==================================================
+14. FINALE ZUR LEITFRAGE
+==================================================
+
+Das bestehende Finale beibehalten, aber fachlich anspruchsvoll gestalten.
+
+Leitfrage:
+
+„Warum hatten die Menschen um 1500 das Gefühl, in einer neuen Zeit zu leben?“
+
+Die Schüler sollen zunächst SELBST überlegen.
+
+Nicht sofort eine Musterlösung zeigen.
+
+Zeige die vier Themen nur als Erinnerung:
+
+BUCHDRUCK
+FORSCHUNG
+WELTBILD
+ENTDECKUNGSFAHRTEN
+
+Dann:
+
+„Erklärt die Leitfrage mit mindestens drei der vier Bereiche.“
+
+HILFE 1:
+Satzanfänge.
+
+HILFE 2:
+Kernaussagen.
+
+Erst danach mögliche Musterlösung.
+
+Mögliche Musterlösung:
+
+„Um 1500 veränderte sich in mehreren Bereichen der Umgang mit Wissen und Welt. Durch den Buchdruck konnten sich Wissen und neue Ideen schneller verbreiten. Einige Gelehrte beobachteten und untersuchten stärker selbst und überprüften überliefertes Wissen. Neue Beobachtungen stellten alte Vorstellungen vom Weltall infrage. Entdeckungsfahrten erweiterten außerdem das Wissen der Europäer über die Welt.“
+
+WICHTIG:
+Nicht behaupten, dass ALLE Menschen um 1500 diese Veränderungen gleichermaßen wahrnahmen.
+
+==================================================
+15. TECHNISCHE UMSETZUNG DER ÜBERARBEITUNG
+==================================================
+
+Verändere funktionierende technische Teile nur, wenn es für die neuen Aufgaben notwendig ist.
+
+Alle neuen Aufgaben müssen iPad-tauglich sein.
+
+Freie Textfelder:
+- gut sichtbare Eingabefelder
+- iPad-Tastatur darf Layout nicht zerstören
+- mindestens 16px Schriftgröße im Input
+- Enter und sichtbarer „Prüfen“-Button sollen funktionieren
+
+Bei Zuordnungs-/Reihenfolgeaufgaben:
+Nicht ausschließlich Drag-and-drop.
+
+Zusätzlich:
+Antippen + Ziel auswählen
+oder
+Pfeiltasten / hoch-runter Buttons.
+
+==================================================
+16. DATENSTRUKTUR
+==================================================
+
+Alle neuen Aufgaben weiterhin zentral editierbar halten.
+
+Insbesondere für Freitextaufgaben:
+
+{
+ type: "keyword",
+ prompt: "...",
+ acceptedAnswers: [...],
+ hint1: "...",
+ hint2: "...",
+ hint3: "...",
+ successFeedback: "..."
+}
+
+Für Multiple Choice:
+richtige Antwort(en), Feedback und Hinweise ebenfalls in der Datenstruktur.
+
+Keine Antworten tief im UI-Code verstecken.
+
+==================================================
+17. QUALITÄTSPRÜFUNG
+==================================================
+
+Bevor du die Überarbeitung abschließt, prüfe:
+
+- Gibt es in jedem Kapitel unterschiedliche Aufgabenformate?
+- Müssen Schüler tatsächlich Wissen aus dem Gedächtnis abrufen?
+- Werden die Schlüsselbegriffe Lettern, geozentrisch, heliozentrisch, Kopernikus und Kolumbus aktiv geschrieben?
+- Wird Gutenberg aktiv erinnert?
+- Werden Begriffe nicht unmittelbar nach ihrer Anzeige abgefragt?
+- Gibt es Ursache-Wirkungs-Aufgaben?
+- gibt es Fehleranalyse?
+- gibt es mindestens zwei kapitelübergreifende Verknüpfungen?
+- gibt es anspruchsvollere Siegelprüfungen?
+- sind falsche Antworten plausibel?
+- bleiben die Arbeitsaufträge trotzdem sprachlich klar?
+- kann jeder Schüler durch gestufte Hilfen weiterkommen?
+- gibt es keine Sackgassen?
+- funktioniert alles per Touch auf dem iPad?
+- bleiben bestehende funktionierende Teile der App erhalten?
+
+FACHLICH BESONDERS PRÜFEN:
+
+- Gutenberg: Buchdruck mit beweglichen Lettern
+- geozentrisch = Erde im Mittelpunkt
+- heliozentrisch = Sonne im Mittelpunkt
+- Kopernikus beschreibt das heliozentrische Modell
+- Kugelgestalt der Erde war schon vor Kolumbus bekannt
+- Kolumbus wollte einen westlichen Seeweg nach Indien finden
+- Kolumbus glaubte, Asien erreicht zu haben
+- Amerika war bereits bewohnt
+- Magellans EXPEDITION vollendete die erste Weltumsegelung; Magellan selbst starb vorher
+- Leonardo veröffentlichte seine anatomischen Forschungen nicht
+- keine Prüfungsfragen nach Galen oder Vesalius
+
+ZIEL DER ÜBERARBEITUNG:
+
+Die App soll sich weiterhin wie ein kleiner Escape Room anfühlen.
+
+Fachlich soll sie sich aber wie eine gute, abwechslungsreiche TESTVORBEREITUNG verhalten.
+
+Die Schüler sollen nach der Bearbeitung nicht nur denken:
+„Ich habe die vier Siegel geöffnet.“
+
+Sondern:
+„Ich kann die wichtigen Begriffe schreiben, Zusammenhänge erklären, typische Fehler erkennen und begründen, warum um 1500 von einer neuen Zeit gesprochen werden kann.“
