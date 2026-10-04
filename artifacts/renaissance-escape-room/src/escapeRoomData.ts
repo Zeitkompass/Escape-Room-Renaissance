@@ -615,21 +615,18 @@ export const chapters: Chapter[] = [
     ],
     symbols: ['symbol_07.png', 'symbol_08.png'],
     tasks: [
-      match(
-        'Routen analysieren',
-        'Ordne die drei schematisch eingezeichneten Routen den Seefahrern beziehungsweise der Expedition zu.',
-        ['Route A', 'Route B', 'Route C'],
-        ['Kolumbus', 'Vasco da Gama', 'Magellans Expedition'],
-        ['0', '1', '2'],
+      keyword(
+        'Kolumbus erreicht Inseln',
+        'Kolumbus wollte Indien erreichen. Welche Inselgruppe erreichte er tatsächlich 1492 bei seiner ersten Landung nach der Überquerung des Atlantiks?',
+        'Bahamas',
+        ['Bahamas', 'die Bahamas', 'Bahama-Inseln', 'Bahamainseln', 'Inseln der Bahamas'],
+        [
+          'Gesucht ist eine Inselgruppe in der Karibik, nicht Kolumbus’ ursprüngliches Reiseziel.',
+          'Der Name der Inselgruppe beginnt mit B und hat sieben Buchstaben.',
+          'Die Inselgruppe heißt Bahamas. Tippe den Namen selbst ein.',
+        ],
         {
-          help: [
-            'Eine Route führt westwärts über den Atlantik.',
-            'Eine Route geht um Afrika herum bis nach Indien.',
-            'Die dritte Route führte zur ersten Weltumsegelung.',
-          ],
-          success: 'Richtig zugeordnet: Die Routen stehen für drei unterschiedliche Fahrten.',
-          error: 'Vergleiche, ob die Route nach Westen, um Afrika herum oder um die Welt führt.',
-          visual: 'routes',
+          success: 'Richtig: Kolumbus erreichte 1492 zunächst Inseln der Bahamas. Er glaubte jedoch, einen Teil Asiens erreicht zu haben.',
         },
       ),
       multi(
@@ -702,15 +699,15 @@ export const chapters: Chapter[] = [
       ),
       keyword(
         'Schlüsselwort: die Fahrt nach Westen',
-        'Auf der hervorgehobenen westlichen Route brach 1492 ein Seefahrer auf. Wie hieß er?',
+        'Welcher Seefahrer brach 1492 nach Westen auf, um Indien zu erreichen, und landete auf Inseln der Bahamas?',
         'Kolumbus',
         ['Kolumbus', 'Christoph Kolumbus'],
         [
-          'Gesucht ist der Seefahrer der ersten Route auf der Karte.',
+          'Gesucht ist der Seefahrer, der die erreichten Inseln für einen Teil Asiens hielt.',
           'Der Name beginnt mit K und steht mit der Reise von 1492 in Verbindung.',
           'Der Name lautet Christoph Kolumbus. Tippe „Kolumbus“ oder den vollständigen Namen selbst ein.',
         ],
-        { visual: 'columbus-route', success: 'Richtig: Christoph Kolumbus brach 1492 westwärts über den Atlantik auf.' },
+        { success: 'Richtig: Christoph Kolumbus brach 1492 westwärts über den Atlantik auf.' },
       ),
       boolean(
         'Richtig oder falsch?',

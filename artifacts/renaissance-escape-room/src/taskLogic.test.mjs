@@ -86,6 +86,19 @@ test('Weltbild-Korrekturen sind gemischt und enthalten zwei falsche Alternativen
   }
 });
 
+test('Seite 4 fragt Kolumbus’ erste Landung auf den Bahamas ohne Karten ab', () => {
+  const chapter = chapters.find(({ id }) => id === 'fahrten');
+  const task = chapter.tasks[0];
+  assert.equal(task.type, 'keyword');
+  assert.match(task.prompt, /erste[n]? Landung/);
+  assert.equal(isTaskCorrect(task, ['Bahamas']), true);
+  assert.equal(isTaskCorrect(task, [' Inseln der Bahamas ']), true);
+  assert.equal(isTaskCorrect(task, ['Indien']), false);
+  assert.equal(isTaskCorrect(task, ['Asien']), false);
+  assert.equal(chapter.tasks.some(({ visual }) => visual === 'routes' || visual === 'columbus-route'), false);
+  assert.equal(chapter.tasks.some(({ prompt }) => /hervorgehobenen|auf der Karte/.test(prompt)), false);
+});
+
 test('Reihenfolge- und Kettenaufgaben bleiben reihenfolgeabhängig', () => {
   for (const { task } of tasks.filter(({ task }) => task.type === 'order' || task.type === 'chain')) {
     assert.equal(isTaskCorrect(task, [...task.correct].reverse()), false, task.title);
