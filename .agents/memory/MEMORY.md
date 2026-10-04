@@ -1,0 +1,1 @@
+- [Eindeutige Sortieraufgaben](sorting-didactics.md) — fachliche Reihenfolgen müssen eindeutig sein; Einstiegsaufgaben sollen Auswahl und Sortierung nicht gleichzeitig verlangen.
