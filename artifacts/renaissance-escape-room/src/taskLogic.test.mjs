@@ -58,6 +58,15 @@ test('Die erste Buchdruck-Sortieraufgabe hat drei klare Schritte und keine Ablen
   assert.notDeepEqual(first.items, first.correct);
 });
 
+test('Weltbild-Seite 3 fragt Fachwörter ab, ohne die Mittelpunkte in den Beschriftungen zu verraten', () => {
+  const task = chapters.find(({ id }) => id === 'weltbild').tasks[2];
+  assert.equal(task.type, 'match');
+  assert.deepEqual(task.items, ['Heliozentrisch', 'Geozentrisch']);
+  assert.deepEqual(task.choices.map(({ text }) => text), ['Erde', 'Sonne']);
+  assert.equal(isTaskCorrect(task, ['1', '0']), true);
+  assert.equal(isTaskCorrect(task, ['0', '1']), false);
+});
+
 test('Reihenfolge- und Kettenaufgaben bleiben reihenfolgeabhängig', () => {
   for (const { task } of tasks.filter(({ task }) => task.type === 'order' || task.type === 'chain')) {
     assert.equal(isTaskCorrect(task, [...task.correct].reverse()), false, task.title);

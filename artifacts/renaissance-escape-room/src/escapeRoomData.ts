@@ -494,18 +494,18 @@ export const chapters: Chapter[] = [
       ),
       match(
         'Zwei Modelle vergleichen',
-        'Ordne zu, welcher Himmelskörper in der Mitte des jeweiligen Modells steht. In dieser Aufgabe brauchst du die Fachwörter nicht.',
-        ['Modell A: Erde in der Mitte', 'Modell B: Sonne in der Mitte'],
+        'Welcher Himmelskörper steht im jeweiligen Weltbild in der Mitte? Ordne jedem Fachwort Erde oder Sonne zu.',
+        ['Heliozentrisch', 'Geozentrisch'],
         ['Erde', 'Sonne'],
-        ['0', '1'],
+        ['1', '0'],
         {
           help: [
-            'Schau nur auf den Himmelskörper in der Mitte.',
-            'Vergleiche die beiden Mittelpunkte.',
-            'Modell A zeigt die Erde; Modell B zeigt die Sonne in der Mitte.',
+            'Die beiden Weltbilder unterscheiden sich darin, welcher Himmelskörper im Mittelpunkt steht.',
+            'Achte auf die Wortanfänge „helio“ und „geo“.',
+            '„Helio“ bedeutet Sonne, „geo“ bedeutet Erde. „Zentrisch“ bezieht sich auf den Mittelpunkt.',
           ],
-          success: 'Gut verglichen: Die Mittelpunkte der beiden Modelle unterscheiden sich.',
-          error: 'Schau nur darauf, welcher Himmelskörper in der Mitte des jeweiligen Modells steht.',
+          success: 'Richtig: Im heliozentrischen Weltbild steht die Sonne im Mittelpunkt, im geozentrischen die Erde.',
+          error: 'Die Zuordnung stimmt noch nicht. Überlege, auf welchen Himmelskörper sich das jeweilige Fachwort bezieht.',
         },
       ),
       single(
