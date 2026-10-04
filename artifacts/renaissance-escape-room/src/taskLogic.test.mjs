@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { chapters } from './escapeRoomData.ts';
 import { isTaskCorrect } from './taskLogic.ts';
+import { randomizeChapterTasks, randomizeTask, tasksInSavedOrder } from './taskRandomization.ts';
 
 const tasks = chapters.flatMap((chapter) =>
   chapter.tasks.map((task) => ({ chapter, task })),
@@ -110,5 +111,81 @@ test('Jedes Kapitel endet mit einer Siegelprüfung und vergibt genau zwei Symbol
   for (const chapter of chapters) {
     assert.equal(chapter.tasks.at(-1).sealExam, true, chapter.title);
     assert.equal(chapter.symbols.length, 2, chapter.title);
+  }
+});
+
+function seededRandom(seed) {
+  let state = Math.imul(seed, 0x9e3779b9) >>> 0;
+  return () => {
+    state = (Math.imul(state, 1664525) + 1013904223) >>> 0;
+    return state / 4294967296;
+  };
+}
+
+test('Alle zufälligen Darstellungen behalten die fachlich korrekten Antworten', () => {
+  for (const { task } of tasks) {
+    const unchanged = JSON.stringify(task);
+    for (let seed = 1; seed <= 30; seed += 1) {
+      const presentation = randomizeTask(task, seededRandom(seed));
+      let answer;
+      if (task.type === 'single' || task.type === 'multi') {
+        const correctTexts = task.correct.map((value) => task.items[Number(value)]);
+        answer = correctTexts.map((text) => String(presentation.items.indexOf(text)));
+        const incorrectIndex = presentation.items.findIndex((text) => !correctTexts.includes(text));
+        assert.equal(isTaskCorrect(presentation, [String(incorrectIndex)]), false, task.title);
+      } else if (task.type === 'match' || task.type === 'fill' || task.type === 'boolean') {
+        answer = presentation.items.map((text) => task.correct[task.items.indexOf(text)]);
+        if (task.type === 'match' || task.type === 'fill') {
+          assert.deepEqual([...presentation.choices].sort((a, b) => a.value.localeCompare(b.value)),
+            [...task.choices].sort((a, b) => a.value.localeCompare(b.value)), task.title);
+        }
+      } else {
+        answer = task.correct;
+      }
+      assert.equal(isTaskCorrect(presentation, answer), true, task.title);
+      assert.equal(isTaskCorrect(presentation, []), false, task.title);
+      assert.deepEqual([...presentation.items].sort(), [...task.items].sort(), task.title);
+      if (task.type === 'order') {
+        assert.equal(isTaskCorrect(presentation, presentation.items), false, task.title);
+      }
+    }
+    assert.equal(JSON.stringify(task), unchanged, task.title);
+  }
+});
+
+test('Wiederholungen variieren Fragen, Antwortpositionen, Zuordnungen und Bausteine', () => {
+  for (const type of ['single', 'multi', 'match', 'order', 'chain', 'boolean']) {
+    const task = tasks.find(({ task }) => task.type === type).task;
+    const variants = new Set();
+    for (let seed = 1; seed <= 30; seed += 1) {
+      const presentation = randomizeTask(task, seededRandom(seed));
+      variants.add(JSON.stringify({ items: presentation.items, choices: presentation.choices }));
+    }
+    assert.ok(variants.size > 1, type);
+  }
+});
+
+test('Kapitel mischen freie Aufgaben, erhalten Kolumbus auf Platz 2 und zusammengehörige Prüfungen', () => {
+  for (const chapter of chapters) {
+    const variants = new Set();
+    for (let seed = 1; seed <= 30; seed += 1) {
+      const run = randomizeChapterTasks(chapter, seededRandom(seed));
+      assert.equal(run[0], chapter.tasks[0]);
+      assert.deepEqual(run.filter(({ sealExam }) => sealExam),
+        chapter.tasks.filter(({ sealExam }) => sealExam));
+      assert.equal(run.at(-1).sealExam, true);
+      assert.deepEqual(run.map(({ title }) => title).sort(),
+        chapter.tasks.map(({ title }) => title).sort());
+      if (chapter.id === 'fahrten') {
+        assert.equal(run[1].correct[0], 'Kolumbus');
+        const magellanIndex = run.findIndex(({ title }) => title === 'Magellans Expedition');
+        assert.equal(run[magellanIndex - 1].title, 'Richtig oder falsch?');
+      }
+      const titles = run.map(({ title }) => title);
+      assert.deepEqual(tasksInSavedOrder(chapter, titles), run);
+      variants.add(JSON.stringify(titles));
+    }
+    assert.ok(variants.size > 1, chapter.title);
+    assert.equal(tasksInSavedOrder(chapter, ['veraltete Aufgabe']), chapter.tasks);
   }
 });

@@ -1,1 +1,2 @@
 - [Eindeutige Sortieraufgaben](sorting-didactics.md) — fachliche Reihenfolgen müssen eindeutig sein; Einstiegsaufgaben sollen Auswahl und Sortierung nicht gleichzeitig verlangen.
+- [Lernen durch Wiederholung](replay-learning.md) — Kinder sollen Inhalte statt Antwortpositionen lernen; Zufall darf didaktische Abhängigkeiten nicht aufheben.

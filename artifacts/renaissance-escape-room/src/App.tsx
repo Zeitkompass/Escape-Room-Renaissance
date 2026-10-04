@@ -1,12 +1,14 @@
 import { useEffect, useMemo, useState } from 'react';
 import { chapters, finalCopy, introCopy, type Chapter, type Task } from './escapeRoomData';
 import { isTaskCorrect } from './taskLogic';
+import { randomizeChapterTasks, randomizeTask, tasksInSavedOrder } from './taskRandomization';
 
 type Save = {
   opened: boolean;
   completed: string[];
   current: string | null;
   taskIndex: Record<string, number>;
+  taskOrder: Record<string, string[]>;
   unlocked: boolean;
   finale: boolean;
 };
@@ -20,6 +22,7 @@ const initialSave: Save = {
   completed: [],
   current: null,
   taskIndex: {},
+  taskOrder: {},
   unlocked: false,
   finale: false,
 };
@@ -43,6 +46,7 @@ function App() {
   const [feedback, setFeedback] = useState<{ ok: boolean; text: string } | null>(null);
   const [hint, setHint] = useState(0);
   const [orderList, setOrderList] = useState<string[]>([]);
+  const [presentedTask, setPresentedTask] = useState<Task | null>(null);
   const [code, setCode] = useState<string[]>(Array(8).fill(''));
   const [codeError, setCodeError] = useState(false);
   const [helpLevel, setHelpLevel] = useState(0);
@@ -57,12 +61,12 @@ function App() {
     }
   }, [save]);
 
-  const chapter = useMemo(
-    () => chapters.find((item) => item.id === save.current) ?? null,
-    [save.current],
-  );
+  const chapter = useMemo(() => {
+    const source = chapters.find((item) => item.id === save.current);
+    return source ? { ...source, tasks: tasksInSavedOrder(source, save.taskOrder[source.id]) } : null;
+  }, [save.current, save.taskOrder]);
   const taskIndex = chapter ? Math.min(save.taskIndex[chapter.id] ?? 0, chapter.tasks.length - 1) : 0;
-  const task = chapter?.tasks[taskIndex] ?? null;
+  const task = presentedTask ?? chapter?.tasks[taskIndex] ?? null;
   const completedCount = save.completed.length;
 
   function updateSave(patch: Partial<Save>) {
@@ -70,24 +74,31 @@ function App() {
   }
 
   function resetTaskState(nextTask: Task | null) {
+    const randomized = nextTask ? randomizeTask(nextTask) : null;
+    setPresentedTask(randomized);
     setAttempt([]);
     setTries(0);
     setFeedback(null);
     setHint(0);
-    setOrderList(nextTask?.type === 'order' ? [...nextTask.items] : []);
+    setOrderList(randomized?.type === 'order' ? [...randomized.items] : []);
   }
 
   function openChapter(nextChapter: Chapter) {
     const nextIndex = save.completed.includes(nextChapter.id)
       ? 0
       : Math.min(save.taskIndex[nextChapter.id] ?? 0, nextChapter.tasks.length - 1);
+    const nextTasks = nextIndex === 0 &&
+      (save.completed.includes(nextChapter.id) || !save.taskOrder[nextChapter.id])
+      ? randomizeChapterTasks(nextChapter)
+      : tasksInSavedOrder(nextChapter, save.taskOrder[nextChapter.id]);
     updateSave({
       opened: true,
       current: nextChapter.id,
       taskIndex: { ...save.taskIndex, [nextChapter.id]: nextIndex },
+      taskOrder: { ...save.taskOrder, [nextChapter.id]: nextTasks.map(({ title }) => title) },
     });
     setView('chapter');
-    resetTaskState(nextChapter.tasks[nextIndex] ?? null);
+    resetTaskState(nextTasks[nextIndex] ?? null);
   }
 
   function backToOverview() {
@@ -349,7 +360,7 @@ function App() {
             <div className="workbench">
               <section className="task-panel">
                 <div className="stepper">
-                  <span>{task.sealExam ? 'Siegelprüfung' : `Manuskriptseite ${chapters.indexOf(chapter) + 1}`}</span>
+                  <span>{task.sealExam ? 'Siegelprüfung' : `Manuskriptseite ${chapters.findIndex(({ id }) => id === chapter.id) + 1}`}</span>
                   <span>{taskIndex + 1} / {chapter.tasks.length}</span>
                 </div>
                 <TaskView
@@ -799,7 +810,10 @@ function TaskView({
             <div className="boolean-row" key={`${text}-${index}`}>
               <div className="option boolean-statement">{text}</div>
               <div className="boolean-actions">
-                {(['true', 'false'] as const).map((value) => (
+                {(task.choices ?? [
+                  { text: 'Richtig', value: 'true' },
+                  { text: 'Falsch', value: 'false' },
+                ]).map(({ text: label, value }) => (
                   <button
                     className={`btn ${attempt[index] === value ? '' : 'secondary'}`}
                     key={value}
@@ -815,7 +829,7 @@ function TaskView({
                     }}
                     data-testid={`boolean-${index + 1}-${value}`}
                   >
-                    {value === 'true' ? 'Richtig' : 'Falsch'}
+                    {label}
                   </button>
                 ))}
               </div>

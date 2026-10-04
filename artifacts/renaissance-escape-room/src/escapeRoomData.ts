@@ -629,6 +629,18 @@ export const chapters: Chapter[] = [
           success: 'Richtig: Kolumbus erreichte 1492 zunächst Inseln der Bahamas. Er glaubte jedoch, einen Teil Asiens erreicht zu haben.',
         },
       ),
+      keyword(
+        'Schlüsselwort: die Fahrt nach Westen',
+        'Welcher Seefahrer brach 1492 nach Westen auf, um Indien zu erreichen, und landete auf Inseln der Bahamas?',
+        'Kolumbus',
+        ['Kolumbus', 'Christoph Kolumbus'],
+        [
+          'Gesucht ist der Seefahrer, der die erreichten Inseln für einen Teil Asiens hielt.',
+          'Der Name beginnt mit K und steht mit der Reise von 1492 in Verbindung.',
+          'Der Name lautet Christoph Kolumbus. Tippe „Kolumbus“ oder den vollständigen Namen selbst ein.',
+        ],
+        { success: 'Richtig: Christoph Kolumbus brach 1492 westwärts über den Atlantik auf.' },
+      ),
       multi(
         'Warum unterstützte Spanien Kolumbus?',
         'Wähle die drei Ziele des spanischen Königspaars.',
@@ -696,18 +708,6 @@ export const chapters: Chapter[] = [
           success: 'Die Irrtümer sind korrigiert: Kolumbus suchte Indien, deutete die Ankunft als Asien und traf auf bereits bewohnte Gebiete.',
           error: 'Unterscheide zwischen Kolumbus’ Ziel, seiner eigenen Deutung und der Bevölkerung Amerikas.',
         },
-      ),
-      keyword(
-        'Schlüsselwort: die Fahrt nach Westen',
-        'Welcher Seefahrer brach 1492 nach Westen auf, um Indien zu erreichen, und landete auf Inseln der Bahamas?',
-        'Kolumbus',
-        ['Kolumbus', 'Christoph Kolumbus'],
-        [
-          'Gesucht ist der Seefahrer, der die erreichten Inseln für einen Teil Asiens hielt.',
-          'Der Name beginnt mit K und steht mit der Reise von 1492 in Verbindung.',
-          'Der Name lautet Christoph Kolumbus. Tippe „Kolumbus“ oder den vollständigen Namen selbst ein.',
-        ],
-        { success: 'Richtig: Christoph Kolumbus brach 1492 westwärts über den Atlantik auf.' },
       ),
       boolean(
         'Richtig oder falsch?',
