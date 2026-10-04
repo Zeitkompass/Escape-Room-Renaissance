@@ -224,28 +224,27 @@ export const chapters: Chapter[] = [
     ],
     symbols: ['symbol_01.png', 'symbol_02.png'],
     tasks: [
-      chain(
+      order(
         'Eine Erfindung verändert die Verbreitung von Wissen',
-        'Bringe die Ursache-Wirkungs-Kette in eine sinnvolle Reihenfolge. Wähle fünf Bausteine aus; zwei gehören nicht in die Kette. Tippe einen Baustein zum Hinzufügen an. Mit den Pfeilen ordnest du die gewählten Bausteine.',
+        'Bringe die drei Schritte in die richtige Reihenfolge: von den beweglichen Buchstaben bis zur Verbreitung von Wissen. Alle drei Schritte gehören dazu; ordne sie mit den Pfeilen.',
         [
-          'Mehr gleiche Bücher und Texte können entstehen.',
-          'Bücher werden nicht mehr aus Papier hergestellt.',
-          'Einzelne Metallbuchstaben können neu zusammengesetzt werden.',
-          'Wissen und Neuigkeiten können sich schneller verbreiten.',
-          'Menschen müssen Bücher nicht mehr lesen.',
-          'Dieselben Buchstaben können wiederverwendet werden.',
-          'Texte können schneller hergestellt werden.',
+          'Wissen und Neuigkeiten können sich deshalb schneller verbreiten.',
+          'Die beweglichen Metallbuchstaben werden zu Wörtern zusammengesetzt.',
+          'Texte können dadurch schneller und in vielen gleichen Exemplaren gedruckt werden.',
         ],
         [
-          'Einzelne Metallbuchstaben können neu zusammengesetzt werden.',
-          'Dieselben Buchstaben können wiederverwendet werden.',
-          'Texte können schneller hergestellt werden.',
-          'Mehr gleiche Bücher und Texte können entstehen.',
-          'Wissen und Neuigkeiten können sich schneller verbreiten.',
+          'Die beweglichen Metallbuchstaben werden zu Wörtern zusammengesetzt.',
+          'Texte können dadurch schneller und in vielen gleichen Exemplaren gedruckt werden.',
+          'Wissen und Neuigkeiten können sich deshalb schneller verbreiten.',
         ],
         {
-          success: 'Die Kette zeigt, wie bewegliche Buchstaben die Herstellung und Verbreitung von Texten veränderten.',
-          error: 'Prüfe noch einmal, welche Schritte wirklich eine Ursache oder Folge des Buchdrucks sind.',
+          help: [
+            'Am Anfang stehen die einzelnen beweglichen Metallbuchstaben.',
+            'Überlege, was nach dem Zusammensetzen der Buchstaben möglich wird.',
+            'Schneller gedruckte Texte können sich weiter verbreiten.',
+          ],
+          success: 'Genau: Bewegliche Buchstaben machen den Druck schneller; dadurch kann Wissen mehr Menschen erreichen.',
+          error: 'Beginne mit den Buchstaben. Was kann nach dem Zusammensetzen gedruckt werden, und was folgt daraus?',
         },
       ),
       keyword(

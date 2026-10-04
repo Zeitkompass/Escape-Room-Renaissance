@@ -50,6 +50,14 @@ test('Mehrfachauswahl ist reihenfolgeunabhängig', () => {
   assert.equal(isTaskCorrect(choice, [...choice.correct].reverse()), true);
 });
 
+test('Die erste Buchdruck-Sortieraufgabe hat drei klare Schritte und keine Ablenkungen', () => {
+  const first = chapters.find(({ id }) => id === 'druck').tasks[0];
+  assert.equal(first.type, 'order');
+  assert.equal(first.items.length, 3);
+  assert.deepEqual([...first.items].sort(), [...first.correct].sort());
+  assert.notDeepEqual(first.items, first.correct);
+});
+
 test('Reihenfolge- und Kettenaufgaben bleiben reihenfolgeabhängig', () => {
   for (const { task } of tasks.filter(({ task }) => task.type === 'order' || task.type === 'chain')) {
     assert.equal(isTaskCorrect(task, [...task.correct].reverse()), false, task.title);
