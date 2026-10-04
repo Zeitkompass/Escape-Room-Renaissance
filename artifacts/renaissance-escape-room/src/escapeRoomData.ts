@@ -549,7 +549,7 @@ export const chapters: Chapter[] = [
       ),
       match(
         'Im Manuskript haben sich Fehler eingeschlichen',
-        'Ordne jeden falschen Satzteil seiner richtigen Korrektur zu.',
+        'Ordne jedem falschen Satz die passende Korrektur zu. Prüfe genau: Zwei Antworten sind ebenfalls falsch und bleiben übrig. Jede richtige Korrektur passt nur zu einem Satz.',
         [
           'Kopernikus übernahm das geozentrische Weltbild.',
           'In seinem Modell stand die Erde im Mittelpunkt.',
@@ -557,12 +557,14 @@ export const chapters: Chapter[] = [
           'Galileo widerlegte später das Modell vollständig.',
         ],
         [
-          'Kopernikus beschrieb das heliozentrische Weltbild.',
-          'In diesem Modell steht die Sonne im Mittelpunkt.',
           'Das Modell widersprach der damaligen kirchlichen Lehre.',
+          'Kopernikus bewies erstmals, dass die Erde eine Kugel ist.',
           'Galileo unterstützte das neue Weltbild später mit Beobachtungen.',
+          'Kopernikus beschrieb das heliozentrische Weltbild.',
+          'Galileo entwickelte das geozentrische Weltbild.',
+          'In diesem Modell steht die Sonne im Mittelpunkt.',
         ],
-        ['0', '1', '2', '3'],
+        ['3', '5', '0', '2'],
         {
           help: [
             'Prüfe bei jedem Satz, welches Modell und welcher Mittelpunkt genannt werden.',

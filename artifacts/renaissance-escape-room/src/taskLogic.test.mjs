@@ -67,6 +67,25 @@ test('Weltbild-Seite 3 fragt Fachwörter ab, ohne die Mittelpunkte in den Beschr
   assert.equal(isTaskCorrect(task, ['0', '1']), false);
 });
 
+test('Weltbild-Korrekturen sind gemischt und enthalten zwei falsche Alternativen', () => {
+  const task = tasks.find(({ task }) => task.title === 'Im Manuskript haben sich Fehler eingeschlichen').task;
+  assert.equal(task.choices.length, task.items.length + 2);
+  assert.deepEqual(task.correct.map((value) => task.choices.find((choice) => choice.value === value).text), [
+    'Kopernikus beschrieb das heliozentrische Weltbild.',
+    'In diesem Modell steht die Sonne im Mittelpunkt.',
+    'Das Modell widersprach der damaligen kirchlichen Lehre.',
+    'Galileo unterstützte das neue Weltbild später mit Beobachtungen.',
+  ]);
+  assert.equal(isTaskCorrect(task, ['0', '1', '2', '3']), false);
+  for (const distractor of task.choices.filter(({ value }) => !task.correct.includes(value))) {
+    for (let index = 0; index < task.items.length; index += 1) {
+      const attempt = [...task.correct];
+      attempt[index] = distractor.value;
+      assert.equal(isTaskCorrect(task, attempt), false);
+    }
+  }
+});
+
 test('Reihenfolge- und Kettenaufgaben bleiben reihenfolgeabhängig', () => {
   for (const { task } of tasks.filter(({ task }) => task.type === 'order' || task.type === 'chain')) {
     assert.equal(isTaskCorrect(task, [...task.correct].reverse()), false, task.title);
